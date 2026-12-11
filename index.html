@@ -161,8 +161,8 @@ body.onpic .gnb .logo img{filter:invert(1)}
 .s-promo{background:var(--paper);color:var(--ink)}
 .s-promo .h2{position:absolute;left:160px;top:200px}
 .s-promo .head-lead{position:absolute;left:976px;top:200px;width:784px;color:#444}
-.s-promo .car{position:absolute;left:160px;top:350px;width:784px;aspect-ratio:784/248;overflow:hidden}
-.s-promo .car img{width:101.75%;max-width:none;margin:-2.14% 0 0 -1.07%}
+.s-promo .car{position:absolute;left:160px;top:350px;width:784px;height:248px;overflow:hidden;border-radius:14px;background:#fff}
+.s-promo .car img{width:100%;height:100%;object-fit:cover;object-position:center 58%}
 .s-promo .ads{position:absolute;left:160px;top:622px;width:784px;height:258px;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:258px;gap:24px}
 .s-promo .ads img{width:100%;height:100%;object-fit:cover;border-radius:14px}
 .s-promo .list{position:absolute;left:976px;top:350px;width:784px;height:530px;list-style:none;border-top:2px solid var(--ink);display:flex;flex-direction:column}
@@ -329,7 +329,7 @@ textarea{resize:none;height:64px}
   .s-promo .ads{display:grid!important;grid-template-columns:repeat(3,1fr);grid-template-rows:auto;gap:8px;margin-top:16px}
   .s-promo .ads img{height:auto;aspect-ratio:1}
   .s-promo .car{aspect-ratio:auto}
-  .s-promo .car img{width:100%;margin:0}
+  .s-promo .car img{height:auto}
   .s-promo .list{display:block}
   .s-promo .list{margin-top:32px}
   .s-promo .list h3{font-size:19px}
@@ -497,14 +497,14 @@ textarea{resize:none;height:64px}
   <div class="stage">
     <h2 class="h2">불깨를 알리는 방법</h2>
     <p class="lead head-lead">잠실 팝업 오픈에 맞춰 준비하고 있는 홍보 계획입니다.<br>차량과 옥외광고, 전속 모델 히밥의 콘텐츠로 브랜드를 알리고 팝업 방문으로 이어지게 합니다.</p>
-    <div class="car"><img src="assets/car-side.webp" alt="도깨비와 불꽃 그래픽으로 래핑한 불깨 아트카 시안"></div>
+    <div class="car"><img src="assets/car-side.webp" alt="불꽃과 치즈 떡볶이 그래픽으로 래핑한 메르세데스-AMG SL 63 불깨 아트카 측면 시안"></div>
     <div class="ads">
       <img src="assets/ad-shelter.webp" alt="버스 정류장 불깨 광고 시안">
       <img src="assets/ad-bus.webp" alt="불깨 그래픽을 입힌 버스 광고 시안">
       <img src="assets/ad-subway.webp" alt="지하철 역사 불깨 광고 시안">
     </div>
     <ul class="list">
-      <li><a class="more" href="promo.html#artcar" aria-label="브랜드 아트카 이미지 보기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a><h3>브랜드 아트카</h3><p>도깨비와 불꽃 그래픽, 시그니처 레드로 차량 전체를 래핑합니다.<br>도심을 달리며 브랜드를 알리고 공식 SNS의 팝업 소식과 연결합니다.</p></li>
+      <li><a class="more" href="promo.html#artcar" aria-label="브랜드 아트카 이미지 보기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a><h3>브랜드 아트카</h3><p>메르세데스-AMG SL 63 차량 전체를 도깨비와 불꽃 그래픽, 시그니처 레드로 래핑합니다.<br>도심을 달리며 브랜드를 알리고 공식 SNS의 팝업 소식과 연결합니다.</p></li>
       <li><a class="more" href="promo.html#outdoor" aria-label="국내 옥외광고 이미지 보기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a><h3>국내 옥외광고</h3><p>버스 정류장과 버스, 지하철 역사 광고로 출퇴근길과 생활권에서 불깨를 알립니다.</p></li>
       <li><a class="more" href="promo.html#heebab" aria-label="전속 모델 히밥 이미지 보기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a><h3>전속 모델 히밥</h3><p>먹방 크리에이터 히밥이 불깨 전속 모델로 함께합니다.<br>히밥 공식 유튜브에서 시그니처 떡볶이와 잠실 팝업 콘텐츠를 선보입니다.</p></li>
       <li><a class="more" href="promo.html#community" aria-label="숏폼과 지역 커뮤니티 이미지 보기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a><h3>숏폼과 지역 커뮤니티</h3><p>먹방과 밀키트 조리 숏폼을 만들고, 잠실·송파 생활권 커뮤니티에 팝업 위치와 운영 시간을 안내합니다.</p></li>
